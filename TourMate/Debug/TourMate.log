@@ -1,0 +1,31 @@
+﻿  LoginForm.cpp
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\LoginForm.cpp(6): warning C4829: Possibly incorrect parameters to function main. Consider 'int main(Platform::Array<Platform::String^>^ argv)'
+  MainMenuForm.cpp
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(168): error C2059: syntax error: '}'
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(168): error C2143: syntax error: missing ';' before '}'
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(124): error C2065: 'SqlConnection': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(124): error C2065: 'con': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(124): error C2653: 'DbConnection': is not a class or namespace name
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(124): error C3861: 'GetConnection': identifier not found
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(126): error C2065: 'SqlCommand': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(126): error C2065: 'cmd': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(126): error C2061: syntax error: identifier 'SqlCommand'
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(127): error C2065: 'cmd': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(127): error C2065: 'txtUsername': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(128): error C2065: 'cmd': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(128): error C2065: 'txtPassword': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(130): error C2065: 'SqlDataAdapter': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(130): error C2065: 'adapt': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(130): error C2061: syntax error: identifier 'SqlDataAdapter'
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(135): error C2065: 'con': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(136): error C2065: 'adapt': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(137): error C2065: 'con': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(144): error C2065: 'VehicleRegistrationForm': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(144): error C2065: 'vehicleform': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(144): error C2061: syntax error: identifier 'VehicleRegistrationForm'
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(145): error C2065: 'vehicleform': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(161): error C2065: 'txtUsername': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(162): error C2065: 'txtPassword': undeclared identifier
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(169): error C2059: syntax error: '}'
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\MainMenuForm.h(169): error C2143: syntax error: missing ';' before '}'
+  Generating Code...

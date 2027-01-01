@@ -1,0 +1,9 @@
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.vcxproj.AssemblyReference.cache
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.AvailableVehiclesForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.CompanyDetailsForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.DeveloperForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.LoginForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.MainMenuForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.SalesManagementForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.VehicleManagementForm.resources
+E:\pasidu\icbt computing and software engineering\assignments\fundamentals in programming\TourMate\TourMate\x64\Debug\TourMate.vcxproj.GenerateResource.cache

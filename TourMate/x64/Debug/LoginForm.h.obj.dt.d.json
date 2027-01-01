@@ -1,0 +1,18 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\loginform.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\mainmenuform.h",
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\vehiclemanagementform.h",
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\dbconnection.h",
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\salesmanagementform.h",
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\companydetailsform.h",
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\availablevehiclesform.h",
+            "e:\\pasidu\\icbt computing and software engineering\\assignments\\fundamentals in programming\\tourmate\\tourmate\\developerform.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
